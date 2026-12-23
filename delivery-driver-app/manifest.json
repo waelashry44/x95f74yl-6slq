@@ -1,11 +1,11 @@
 {
-    "name": "تطبيق المندوب",
-    "short_name": "تطبيق المندوب",
+    "name": "لمة بايت — تطبيق المندوب",
+    "short_name": "لمة بايت",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0B3B2E",
     "theme_color": "#0B3B2E",
-    "description": "",
+    "description": "لمة بايت — تطبيق المندوب — تطبيق مندوب توصيل لمة بايت",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

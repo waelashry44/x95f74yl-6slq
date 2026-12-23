@@ -1,11 +1,11 @@
 {
-    "name": "tabliya",
-    "short_name": "tabliya",
+    "name": "لمة بايت — تطبيق العميل",
+    "short_name": "لمة بايت",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0B3B2E",
+    "theme_color": "#0B3B2E",
+    "description": "لمة بايت — تطبيق العميل — توصيل طلبات مع طلب جماعي",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
