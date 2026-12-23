@@ -1,11 +1,11 @@
 {
-    "name": "تطبيق العميل",
-    "short_name": "تطبيق العميل",
+    "name": "tabliya",
+    "short_name": "tabliya",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0B3B2E",
-    "theme_color": "#0B3B2E",
-    "description": "",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "A new Flutter project.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
