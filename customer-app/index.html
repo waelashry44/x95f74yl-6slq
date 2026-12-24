@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
 <head>
   <!--
     If you are serving your web app in a path other than the root, change the
@@ -31,7 +31,8 @@
     screen, and it is up to the app to keep its own content out of the way,
     which is what `SafeArea` is for.
   -->
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B3B2E">
 
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
@@ -53,6 +54,15 @@
 
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <!--
+    PWA decision (131): installable via manifest.json (standalone,
+    icons, ar/RTL) but deliberately NO service worker — builds use
+    flutter build web --pwa-strategy=none (see build_web.sh), so a
+    stale cached build can never mask a fresh publish (that bit us
+    on 2026-12-24). Trade-off accepted: no offline shell; every
+    open fetches the current build. Do not add a caching service
+    worker without a versioned cache-busting strategy.
   -->
   <script src="flutter_bootstrap.js" async></script>
 </body>
