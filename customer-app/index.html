@@ -56,14 +56,24 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <!--
-    PWA decision (131): installable via manifest.json (standalone,
-    icons, ar/RTL) but deliberately NO service worker — builds use
-    flutter build web --pwa-strategy=none (see build_web.sh), so a
-    stale cached build can never mask a fresh publish (that bit us
-    on 2026-12-24). Trade-off accepted: no offline shell; every
-    open fetches the current build. Do not add a caching service
-    worker without a versioned cache-busting strategy.
+    PWA decision (131, updated 2026-12-25): installable via
+    manifest.json (standalone, icons, ar/RTL). Builds still use
+    flutter build web --pwa-strategy=none (see build_web.sh) so
+    Flutter generates no service worker; instead web/sw.js is a
+    hand-written NETWORK-FIRST offline shell: online every open
+    fetches the current publish (a stale cached build can never
+    mask a fresh one — the 2026-12-24 incident), and the cache
+    only serves the last fetched shell when offline. Versioned
+    cache name; activation deletes older caches. API traffic is
+    never intercepted.
   -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
